@@ -1,0 +1,47 @@
+<html>
+<head>
+<title></title>
+<style>
+    p,article
+    {
+        color:rgb(87, 27, 241);
+        background-color: rgb(195, 138, 249);
+        font-size:20px;
+
+    }
+    body{
+        background-color: rgb(155, 238, 255);
+        
+    }
+
+
+</style>
+
+
+
+<body>
+    <center>
+    <p>Hi I´m Shifa</p>
+<p>My favourite subject is art and drama class</p>
+<p>I like to play basketball</p>
+<p>I hate to read books</p>
+<p>I love to watch kdramas</p>
+    </center>
+<article>
+<center>
+    <h2>My hobbies</h2>
+    <ul>
+        <li>Watching kdramas</li>
+        <li>Playing basketball</li>
+        <li>Hanging out with friends</li>
+        <li>Listening to music</li>
+        <li>Traveling</li>
+    </ul>
+    
+</article>
+</center>
+
+
+</body>
+</head>
+</html>
